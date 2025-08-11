@@ -2,8 +2,7 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
-    margin-top: 15px;
-    border-radius: 50px;
+    margin-top: 15px
     
 }
 
@@ -11,27 +10,28 @@ button {
     padding: 15px;
     font-size: 25px;
     border: none;
-    border-radius: 50%;
+    border-radius: 25px;
     background-color: hsl(33, 100%, 50%);
     cursor: pointer;
+    color: white;
 }
 
 
 .display {
-    font-size: 25px;
+    font-size: 22px;
 }
 
 body {
     background-color: rgb(50, 50, 50);
-    color: white;
     font-family: Arial, sans-serif;
     text-align: center;
+    
 }
 
 #calculator {
     max-width: 300px;
     margin: 50px auto;
-    padding: 20px;
+    padding: 15px;
     border-radius: 10px;
     background-color: #232221;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
@@ -44,5 +44,5 @@ body {
 
 h1 {
     text-align: center;
-    color: yellow;
+    color: hsl(33, 100%, 50%);
 }
